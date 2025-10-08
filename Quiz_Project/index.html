@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Advanced Quiz App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="theme-toggle">
+      <button id="theme-btn">🌙 Dark Mode</button>
+    </div>
+
+    <div class="quiz-container">
+      <h1 class="quiz-title">✨ Fun Quiz Challenge ✨</h1>
+
+      <!-- Progress Bar -->
+      <div class="progress-container">
+        <div id="progress-bar"></div>
+      </div>
+
+      <!-- Timer -->
+      <div class="timer">⏳ Time left: <span id="time">15</span>s</div>
+
+      <!-- Quiz Box -->
+      <div id="quiz-box" class="quiz-box">
+        <div id="question" class="question"></div>
+        <div id="options" class="options"></div>
+        <button id="next-btn" class="btn">Next</button>
+      </div>
+
+      <!-- Progress Summary Page -->
+      <div id="progress-box" class="result-box hidden">
+        <h2>📊 Progress Summary</h2>
+        <p id="summary"></p>
+        <div class="progress-container">
+          <div id="final-progress"></div>
+        </div>
+        <button id="final-btn" class="btn">View Final Result</button>
+      </div>
+
+      <!-- Final Result Page -->
+      <div id="result-box" class="result-box hidden">
+        <h2>🎉 Quiz Completed!</h2>
+        <p id="score"></p>
+        <button id="restart-btn" class="btn">Restart Quiz</button>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
